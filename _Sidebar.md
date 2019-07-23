@@ -1,0 +1,3 @@
+auping
+netshow
+puttynator
