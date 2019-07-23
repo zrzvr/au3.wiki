@@ -1,3 +1,3 @@
-auping
-netshow
-puttynator
+* auping
+* netshow
+* puttynator
